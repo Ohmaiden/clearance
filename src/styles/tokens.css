@@ -1,0 +1,83 @@
+/*
+  Design tokens.
+
+  Palette is a cool indigo back office rather than pure black. Rights work is
+  ledger work, so the surfaces are paper thin layers over a navy base and every
+  identifier or number is set in a tabular monospace. Status colour is never the
+  only signal: each pill also carries a word and a shape.
+*/
+
+:root {
+  /* Surfaces, darkest to lightest */
+  --ink-900: #0b1020;
+  --ink-850: #0e1527;
+  --ink-800: #121a31;
+  --ink-700: #18213c;
+  --ink-600: #1f2a4a;
+
+  --line: #27324f;
+  --line-strong: #37456b;
+
+  /* Text */
+  --text: #e7eaf4;
+  --text-muted: #97a1bf;
+  --text-faint: #6b7699;
+
+  /* Accents */
+  --accent: #6ea8ff;
+  --accent-strong: #8fbcff;
+  --accent-ink: #08122a;
+  --signal: #f2b33d;
+  --good: #3fd0a4;
+  --bad: #ff6b6b;
+  --violet: #a88bff;
+
+  /* Status colours, doubling as the splits bar segments */
+  --status-cleared: #3fd0a4;
+  --status-pending: #f2b33d;
+  --status-restricted: #ff8f5e;
+  --status-expired: #7d89ad;
+  --status-disputed: #a88bff;
+
+  --role-writer: #6ea8ff;
+  --role-publisher: #a88bff;
+  --role-label: #3fd0a4;
+  --role-performer: #f2b33d;
+
+  /* Type */
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-mono:
+    ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Mono', Menlo, Consolas,
+    monospace;
+
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 14px;
+
+  --shadow-drawer: -24px 0 60px rgb(3 6 16 / 55%);
+  --shadow-raised: 0 10px 30px rgb(3 6 16 / 45%);
+
+  --focus-ring: 0 0 0 2px var(--ink-900), 0 0 0 4px var(--accent);
+
+  --header-height: 60px;
+  --sidebar-width: 232px;
+  --transition: 140ms ease;
+}
